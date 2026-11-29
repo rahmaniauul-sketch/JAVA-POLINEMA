@@ -7,7 +7,7 @@ public class Numbers25 {
         myNumbers [2] = new int[1];
 
         for (int i = 0; i < myNumbers.length; i++) {
-            System.out.println(myNumbers.length);
+            System.out.println(myNumbers[0].length);
         }
     }
 }
