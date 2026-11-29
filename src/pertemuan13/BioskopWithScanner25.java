@@ -36,12 +36,14 @@ public class BioskopWithScanner25 {
                     break;
                 }
             }
+        }
+    }
             if(menu == 2) {
             for (int i = 0; i < penonton.length; i++) {
             System.out.print("Baris ke-" + (i + 1) + ": ");
                 for (int j = 0; j < penonton[i].length; j++) {
-                    String kursi = penonton[i][j] == null ? "" : penonton[i][j];
-                    System.out.print(kursi);
+                    String kursi = penonton[i][j] == null ? "***" : penonton[i][j];
+                    System.out.print(kursi + "\t");
                 }
                 System.out.println();
                 }
@@ -50,9 +52,9 @@ public class BioskopWithScanner25 {
                 break;
             }           
         }
+    
     }
     }
-    }
-    }
+    
 
 
