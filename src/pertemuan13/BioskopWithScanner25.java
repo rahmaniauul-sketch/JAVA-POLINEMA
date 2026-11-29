@@ -23,11 +23,15 @@ public class BioskopWithScanner25 {
                     System.out.println("Input tidak sesuai");;
                     
                 }else {
+                if (penonton[baris-1][kolom-1] != null) {
+                    System.out.println("Kursi sudah terisi. Silahkan input yang lain");
+                }else{
                 penonton[baris-1][kolom-1] = nama;
 
                 System.out.print("Input penonton lainnya? (y/n): ");
                 pilihan = sc.nextLine();
-
+                
+                
                 if (pilihan.equalsIgnoreCase("n")) {
                     break;
                 }
@@ -46,6 +50,7 @@ public class BioskopWithScanner25 {
                 break;
             }           
         }
+    }
     }
     }
     }
