@@ -19,6 +19,10 @@ public class BioskopWithScanner25 {
                 kolom = sc.nextInt();
                 sc.nextLine();
 
+                if ((baris > 4|| baris <=0) ||( kolom > 2 || kolom <=0)) {
+                    System.out.println("Input tidak sesuai");;
+                    
+                }else {
                 penonton[baris-1][kolom-1] = nama;
 
                 System.out.print("Input penonton lainnya? (y/n): ");
