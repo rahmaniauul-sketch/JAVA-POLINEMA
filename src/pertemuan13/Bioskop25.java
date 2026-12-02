@@ -1,5 +1,4 @@
 package pertemuan13;
-
 public class Bioskop25 {
     public static void main(String[] args) {
         String [][] penonton = new String[4][2];
@@ -17,9 +16,7 @@ public class Bioskop25 {
         System.out.printf("%s \t %s\n", penonton[2][0], penonton[2][1]);
         System.out.printf("%s \t %s\n", penonton[3][0], penonton[3][1]);
 
-        for (int i = 0; i < penonton.length; i++) {
-            System.out.println("Penonton pada varis ke-" + (i+1) + ":" + String.join(",",penonton[i]));
-        }
+        
 
 
 
